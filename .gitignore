@@ -1,0 +1,6 @@
+*.csv
+day2/
+__pycache__/
+*.pyc
+.venv/
+*.docx
